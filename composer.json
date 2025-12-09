@@ -1,0 +1,17 @@
+{
+    "name": "loq/lab3xmlparser",
+    "autoload": {
+        "psr-4": {
+            "Lab3\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Maria",
+            "email": "tishjevich04masha@gmail.com"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    }
+}
